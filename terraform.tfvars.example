@@ -1,0 +1,18 @@
+# Example Terraform Variables File
+# Copy this to terraform.tfvars and fill in your actual values
+# terraform.tfvars is excluded from version control for security
+
+subscription_id      = "your-subscription-id-here"
+client_id            = "your-client-id-here"
+tenant_id            = "your-tenant-id-here"
+client_secret        = "your-client-secret-here"
+location             = "West US"
+resource_group_name  = "your-resource-group-name"
+storage_account_name = "yourstorageaccountname"
+admin_username       = "your-admin-username"
+admin_password       = "your-secure-password"
+
+common_tags = {
+  environment = "sandbox"
+  owner       = "terraform"
+}
