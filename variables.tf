@@ -53,3 +53,29 @@ variable "common_tags" {
     owner       = "terraform"
   }
 }
+
+variable "sql_server_name" {
+  type        = string
+  description = "The name of the Azure SQL Server (must be globally unique)"
+}
+
+variable "sql_database_name" {
+  type        = string
+  description = "The name of the Azure SQL Database"
+  default     = "rafidb"
+}
+
+variable "sql_admin_password" {
+  type        = string
+  description = "The admin password for the SQL Server"
+  sensitive   = true
+  validation {
+    condition     = length(var.sql_admin_password) >= 8
+    error_message = "SQL admin password must be at least 8 characters long."
+  }
+}
+
+variable "my_ip_address" {
+  type        = string
+  description = "Your IP address for SQL Server firewall rule"
+}

@@ -16,3 +16,9 @@ common_tags = {
   environment = "sandbox"
   owner       = "terraform"
 }
+
+# SQL Database Configuration
+sql_server_name     = "xxxxxxxxxxxxxxxxx"
+sql_database_name   = "xxxxx"
+sql_admin_password  = "xxxxxxxxxxxxxxx!"
+my_ip_address       = "xxxxxxxxxxxxxxxxxxxx"
